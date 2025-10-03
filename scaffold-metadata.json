@@ -1,0 +1,43 @@
+{
+  "name": "headless-commerce-api",
+  "displayName": "Headless Commerce API",
+  "description": "Flexible headless commerce backend with cart, checkout, and order management",
+  "version": "1.0.0",
+  "author": "Augustus Rivers - Offlabel Design",
+  "license": "MIT",
+  "repository": "https://github.com/offlabel-scaffolds/headless-commerce-api",
+  "tech": [
+    "FastAPI",
+    "PostgreSQL",
+    "Redis",
+    "Stripe",
+    "Python"
+  ],
+  "categories": [
+    "backend",
+    "ecommerce"
+  ],
+  "usecases": [
+    "ecommerce",
+    "api"
+  ],
+  "priority": "high",
+  "maturity": "stable",
+  "complexity": "intermediate",
+  "features": [
+    "Cart API",
+    "Checkout",
+    "Inventory",
+    "Webhooks",
+    "Multi-currency",
+    "Tax Engine"
+  ],
+  "hasDemo": true,
+  "hasCLI": false,
+  "securityFeatures": [
+    "Authentication",
+    "Rate Limiting",
+    "CORS"
+  ],
+  "lastUpdated": "2025-10-03"
+}
